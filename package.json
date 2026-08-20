@@ -1,0 +1,11 @@
+{
+  "name": "taya-steps-v10",
+  "version": "10.0.0",
+  "private": true,
+  "description": "TAYA-STEPS V10 personalised support navigator research prototype using simulated DCE data.",
+  "scripts": {
+    "test": "node tests/model.test.js && node tests/research.test.js && node tests/static.test.js && node scripts/audit.mjs",
+    "audit": "node scripts/audit.mjs"
+  },
+  "license": "MIT"
+}

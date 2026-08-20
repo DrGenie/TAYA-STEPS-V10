@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TAYA-STEPS V10 research record",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "build",
+    "modelVersion",
+    "scenarioVersion",
+    "sessionId",
+    "dyadId",
+    "createdAt",
+    "activeScenarioId",
+    "events"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "build": {
+      "type": "string"
+    },
+    "modelVersion": {
+      "type": "string"
+    },
+    "scenarioVersion": {
+      "type": "string"
+    },
+    "sessionId": {
+      "type": "string"
+    },
+    "dyadId": {
+      "type": "string"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "activeScenarioId": {
+      "type": "string"
+    },
+    "participantMode": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "seq",
+          "at",
+          "type",
+          "payload"
+        ]
+      }
+    },
+    "adolescent": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "parent": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "sharedDecision": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "feedback": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "transport": {
+      "type": "object"
+    }
+  }
+}

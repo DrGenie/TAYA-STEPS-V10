@@ -1,0 +1,158 @@
+{
+  "status": "SIMULATED DATA ONLY",
+  "build": "V10",
+  "model_version": "SIM-DCE-2026.10",
+  "purpose": "Demonstration inputs for the TAYA-STEPS V10 research prototype. These values are not empirical findings.",
+  "illustrative_national_dce_dyads": 1500,
+  "latent_classes": [
+    {
+      "id": "flexible_autonomy",
+      "label": "Flexible autonomy",
+      "prior": 0.33,
+      "coefficients": {
+        "wait": {
+          "one_week": 0.55,
+          "two_weeks": 0.2,
+          "four_weeks": -0.5
+        },
+        "mode": {
+          "choice": 1.25,
+          "video": 0.2,
+          "in_person": 0.05
+        },
+        "support": {
+          "self_guided": 0.3,
+          "brief_weekly": 0.65,
+          "structured": 0.15
+        },
+        "parent": {
+          "youth_choice": 1.15,
+          "first_review": 0.1,
+          "regular": -0.85
+        },
+        "continuity": {
+          "same": 0.55,
+          "team": 0.0
+        },
+        "cost": {
+          "zero": 0.85,
+          "twenty": 0.15,
+          "fifty": -0.8
+        }
+      }
+    },
+    {
+      "id": "fast_start",
+      "label": "Fast start",
+      "prior": 0.24,
+      "coefficients": {
+        "wait": {
+          "one_week": 1.55,
+          "two_weeks": 0.55,
+          "four_weeks": -1.1
+        },
+        "mode": {
+          "choice": 0.45,
+          "video": 0.35,
+          "in_person": 0.1
+        },
+        "support": {
+          "self_guided": 0.2,
+          "brief_weekly": 0.65,
+          "structured": 0.4
+        },
+        "parent": {
+          "youth_choice": 0.35,
+          "first_review": 0.2,
+          "regular": -0.3
+        },
+        "continuity": {
+          "same": 0.35,
+          "team": 0.0
+        },
+        "cost": {
+          "zero": 0.65,
+          "twenty": 0.1,
+          "fifty": -0.65
+        }
+      }
+    },
+    {
+      "id": "guided_continuity",
+      "label": "Guided continuity",
+      "prior": 0.27,
+      "coefficients": {
+        "wait": {
+          "one_week": 0.4,
+          "two_weeks": 0.35,
+          "four_weeks": -0.45
+        },
+        "mode": {
+          "choice": 0.35,
+          "video": -0.05,
+          "in_person": 0.45
+        },
+        "support": {
+          "self_guided": -0.7,
+          "brief_weekly": 0.35,
+          "structured": 1.35
+        },
+        "parent": {
+          "youth_choice": 0.25,
+          "first_review": 0.45,
+          "regular": 0.05
+        },
+        "continuity": {
+          "same": 1.2,
+          "team": 0.0
+        },
+        "cost": {
+          "zero": 0.6,
+          "twenty": 0.15,
+          "fifty": -0.55
+        }
+      }
+    },
+    {
+      "id": "family_partnership",
+      "label": "Family partnership",
+      "prior": 0.16,
+      "coefficients": {
+        "wait": {
+          "one_week": 0.45,
+          "two_weeks": 0.35,
+          "four_weeks": -0.45
+        },
+        "mode": {
+          "choice": 0.25,
+          "video": 0.0,
+          "in_person": 0.3
+        },
+        "support": {
+          "self_guided": -0.45,
+          "brief_weekly": 0.35,
+          "structured": 0.85
+        },
+        "parent": {
+          "youth_choice": -0.55,
+          "first_review": 0.8,
+          "regular": 1.25
+        },
+        "continuity": {
+          "same": 0.75,
+          "team": 0.0
+        },
+        "cost": {
+          "zero": 0.7,
+          "twenty": 0.1,
+          "fifty": -0.7
+        }
+      }
+    }
+  ],
+  "notes": [
+    "The latent class labels and coefficients are simulated and do not pre-empt Study 2 findings.",
+    "The final model would replace these values with prespecified estimates from the actual national DCE.",
+    "The validation thresholds and recommendation-strength rules are demonstration rules and require prespecification and validation before live research use."
+  ]
+}

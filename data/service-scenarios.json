@@ -1,0 +1,49 @@
+{
+  "status": "SIMULATED SERVICE SCENARIOS ONLY",
+  "scenario_version": "SIM-SVC-2026.10",
+  "scenarios": [
+    {
+      "id": "balanced",
+      "label": "Balanced simulated service scenario",
+      "available": [
+        "flex_guided",
+        "clinic_continuity",
+        "video_fast",
+        "family_supported",
+        "self_directed"
+      ],
+      "excluded": [
+        "choice_structured"
+      ]
+    },
+    {
+      "id": "digital_first",
+      "label": "Digital-first simulated scenario",
+      "available": [
+        "flex_guided",
+        "video_fast",
+        "self_directed",
+        "choice_structured"
+      ],
+      "excluded": [
+        "clinic_continuity",
+        "family_supported"
+      ]
+    },
+    {
+      "id": "continuity_limited",
+      "label": "Continuity-limited simulated scenario",
+      "available": [
+        "video_fast",
+        "self_directed"
+      ],
+      "excluded": [
+        "flex_guided",
+        "clinic_continuity",
+        "family_supported",
+        "choice_structured"
+      ]
+    }
+  ],
+  "note": "Availability is used only to demonstrate the feasibility filter. It is not a statement about the University of Newcastle Psychology Clinic or any Australian service."
+}
